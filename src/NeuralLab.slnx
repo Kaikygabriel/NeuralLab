@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Mathematics/">
+    <Project Path="Mathematics/NeuralLab.Mathematics/NeuralLab.Mathematics.csproj" />
+  </Folder>
+  <Folder Name="/Mathematics.Test/">
+    <Project Path="Mathematics/NeuralLab.Mathematics.Test/NeuralLab.Mathematics.Test.csproj" />
+  </Folder>
+</Solution>
